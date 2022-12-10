@@ -1,2 +1,4 @@
 work/
 *.iso
+config.bat
+node_modules
